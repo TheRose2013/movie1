@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>현재 상영 중인 영화</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1 class="logo">MOVIE<span>FLIX</span></h1>
+      <nav class="nav">
+        <a href="#" class="nav__link nav__link--active">현재 상영</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <h2 class="hero__title">지금 극장에서 상영 중</h2>
+        <p class="hero__subtitle">최신 개봉 영화를 한눈에 확인하세요</p>
+      </div>
+    </section>
+
+    <section class="movies-section">
+      <div class="movies-section__header">
+        <h3 class="movies-section__title">현재 상영작</h3>
+        <p class="movies-section__count" id="movieCount"></p>
+      </div>
+
+      <div class="error" id="error" hidden>
+        <p class="error__message" id="errorMessage"></p>
+        <button class="error__retry" id="retryBtn">다시 시도</button>
+      </div>
+
+      <div class="movies-grid" id="moviesGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>데이터 제공: The Movie Database (TMDB)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
